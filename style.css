@@ -1,0 +1,61 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #b2bcc2;
+  padding: 15px 30px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links a {
+  color: black;
+  text-decoration: none;
+  font-size: 16px;
+  transition: color 0.3s ease;
+}
+
+.btn-home:hover {
+    color: #6eeeff;
+}
+.btn-about:hover {
+    color: #fff275;
+}
+.btn-portfolio:hover {
+    color: #e14141;
+}
+
+.bluepage {
+  background-color: #6eeeff;
+  padding: 20px;
+}
+
+.yellowpage {
+  background-color: #fff275;
+  padding: 20px;
+}
+
+.redpage {
+  background-color: #e14141;
+  padding: 20px;
+}
+
+.page {
+  background-color: white;
+  padding: 20px;
+}
+
+.footer {
+  background-color: #b2bcc2;
+  padding: 20px;
+}
